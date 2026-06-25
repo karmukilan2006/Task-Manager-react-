@@ -1,0 +1,86 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 1024px) {
+  .app-container {
+    padding: 20px;
+  }
+}
+
+.app-header {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-container h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.75px;
+  color: var(--text-h);
+}
+
+.app-logo {
+  width: 36px;
+  height: 36px;
+  color: var(--accent);
+}
+
+.app-tagline {
+  margin: 8px 0 0 0;
+  font-size: 16px;
+  color: var(--text);
+}
+
+.app-main {
+  display: flex;
+  gap: 40px;
+  flex-grow: 1;
+  align-items: flex-start;
+}
+
+@media (max-width: 900px) {
+  .app-main {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+  }
+
+  .app-sidebar {
+    position: static;
+    width: 100%;
+  }
+}
+
+.app-sidebar {
+  width: 380px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 40px;
+}
+
+.app-content {
+  flex-grow: 1;
+  min-width: 0; /* Prevents flex items from breaking grid layouts */
+}
+
+.app-footer {
+  margin-top: 60px;
+  border-top: 1px solid var(--border);
+  padding-top: 24px;
+  text-align: center;
+  color: var(--text);
+  font-size: 14px;
+  opacity: 0.8;
+}
